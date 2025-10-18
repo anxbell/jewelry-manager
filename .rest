@@ -1,0 +1,43 @@
+### GET all jewelry
+GET http://localhost:3000/api/jewelry
+
+### GET jewelry by ID
+GET http://localhost:3000/api/jewelry/3
+
+### GET jewelry by ID
+GET http://localhost:3000/api/jewelry/99
+
+### GET jewelry by ID
+GET http://localhost:3000/api/jewelry/aaaaa
+
+
+### POST create new jewelry
+POST http://localhost:3000/api/jewelry
+Content-Type: application/json
+
+{
+  "name": "Stone Pendant",
+  "description": "This is my description",
+  "material": "Silver",
+  "price": 85,
+  "inStock": true
+}
+
+### PUT update jewelry
+PUT http://localhost:3000/api/jewelry/13
+Content-Type: application/json
+
+{
+  "price": 800,
+  "inStock": false
+}
+
+### GET jewelry by ID
+GET http://localhost:3000/api/jewelry/13
+
+### DELETE jewelry
+DELETE http://localhost:3000/api/jewelry/13
+
+
+### GET count of in-stock jewelry (recursion test)
+GET http://localhost:3000/api/jewelry/stock/count
