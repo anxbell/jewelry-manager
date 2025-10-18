@@ -4,7 +4,7 @@ This is a Jewelry CRUD application. I developed an API for managing a jewelry co
 
 The purpose of this software is to practice my understanding of CRUD and strengthen my knowledge of TypeScript and backend development. Building this project, which is a fully functional API, helped me to learn more about writing automated tests, requests, and error handling. This project helped me to use good principles to achieve a maintainable and scalable project. Also, it helped me to structure a backend project properly. The main goals are to deepen my knowledge of TS and RESTful API design. 
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://www.youtube.com/watch?v=qEfFNzlpLOQ)
 
 # Development Environment
 
@@ -18,10 +18,10 @@ Nodemon – to run the server in development mode with automatic reloads.
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-
-- [Web Site Name](http://url.link.goes.here)
-- [Web Site Name](http://url.link.goes.here)
+- [Swagger Installation](https://swagger.io/docs/open-source-tools/swagger-ui/usage/installation/)
+- [NodeJS RESTful API Testing With Jest and Supertest](https://medium.com/@palrajesh/nodejs-restful-api-testing-with-jest-and-supertest-490d636fe71)
+- [Best practices for RESTful web API design](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design)
+- [Node.js TypeScript - w3schools](https://www.w3schools.com/nodejs/nodejs_typescript.asp)
 
 # Future Work
 
