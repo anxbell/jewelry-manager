@@ -4,7 +4,7 @@ This is a Jewelry CRUD application. I developed an API for managing a jewelry co
 
 The purpose of this software is to practice my understanding of CRUD and strengthen my knowledge of TypeScript and backend development. Building this project, which is a fully functional API, helped me to learn more about writing automated tests, requests, and error handling. This project helped me to use good principles to achieve a maintainable and scalable project. Also, it helped me to structure a backend project properly. The main goals are to deepen my knowledge of TS and RESTful API design. 
 
-[Software Demo Video](https://www.youtube.com/watch?v=joTrGEAxplg)
+[Jewelry API Demo Video](https://www.youtube.com/watch?v=joTrGEAxplg)
 
 # Development Environment
 
